@@ -1,8 +1,8 @@
 # Hi, I'm Ana Sequeira 👋
 
-**Frontend Engineering Lead | Building digital products**
+**Engineering Manager, Frontend Tech Lead**
 
-I'm a software engineer and technical leader based in Portugal, combining hands-on frontend engineering with team leadership, software quality and product development. I enjoy creating useful digital products and helping engineering teams grow.
+I'm an Engineering Manager focused on frontend engineering, with more than a decade of experience in IT. I combine hands-on technical leadership with coaching, team development and cross-functional delivery. Outside work, I build digital products through TeqSeq.
 
 ## Engineering & leadership
 
@@ -15,7 +15,7 @@ I'm a software engineer and technical leader based in Portugal, combining hands-
 
 | Area | Technologies and practices |
 | --- | --- |
-| Frontend | Blazor, .NET, C#, TypeScript, JavaScript, HTML, CSS, Tailwind CSS |
+| Frontend | React, Angular, Blazor, .NET, C#, TypeScript, JavaScript, HTML, CSS, Tailwind CSS |
 | Quality | Playwright, Appium, automated testing, end-to-end testing |
 | Delivery | Git, GitHub, Azure DevOps, CI/CD |
 | Innovation | AI-assisted development, agentic workflows and developer experience |
