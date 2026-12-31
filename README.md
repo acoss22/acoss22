@@ -28,4 +28,4 @@ I'm an Engineering Manager focused on frontend engineering, with more than a dec
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/ana-sequeira-dev/) · [TeqSeq](https://teqseq.com/) · [NihongoTech](https://nihongotech.teqseq.com/)
+[LinkedIn](https://www.linkedin.com/in/ana-sequeira-eng/) · [TeqSeq](https://teqseq.com/) · [NihongoTech](https://nihongotech.teqseq.com/)
